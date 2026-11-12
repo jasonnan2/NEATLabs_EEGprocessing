@@ -44,7 +44,7 @@ closeLog = onCleanup(@() fclose(fid));
 
 files = pickList(rawData, {filePattern});
 if isempty(subjectIdx), subjectIdx = 1:numel(files); end
-files = files(subjectIdx);
+files = natsort(files(subjectIdx));
 
 %% ===================== RUN PIPELINE =====================
 for s = 1:numel(files)

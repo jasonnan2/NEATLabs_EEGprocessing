@@ -46,7 +46,7 @@ for aligni = 1:length(indalign)
     EEGmain = pop_reref( EEGmain, []);
     ind = find(ismember({EEGmain.chanlocs.labels},'TIMESTAMP'));
     if ~isempty(ind)
-        EEGmain = pop_select(EEGmainEEGmain,'nochannel',ind);
+        EEGmain = pop_select(EEGmain,'nochannel',ind);
     end
     try %#ok
         EEGmain = pop_chanedit(EEGmain, 'eval','chans = pop_chancenter( chans, [],[]);');
